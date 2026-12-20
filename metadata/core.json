@@ -1,0 +1,25 @@
+{
+	"min_firmware": "1.0.3",
+	"metadata": {
+		"id": "Retro-Bub.SG1000",
+		"name": "SG-1000",
+		"author": "MiSTer, Florin",
+		"version": "0.1.0",
+		"description": "MiSTer Master System port running SG-1000 games with the TMS9918 palette, save states, and Integer and Nearest scaling",
+		"release_date": "2026-12-20",
+		"license": "GPL-3.0-only"
+	},
+	"hardware": {
+		"button_remap": true
+	},
+	"bitstreams": [
+		{
+			"target": "gamebub_rev4",
+			"filename": "sg1000-gamebub_rev4.bit"
+		},
+		{
+			"target": "gamebub_rev2",
+			"filename": "sg1000-gamebub_rev2.bit"
+		}
+	]
+}
